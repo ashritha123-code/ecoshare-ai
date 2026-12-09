@@ -1,0 +1,21 @@
+{
+  "note": "Deployable Firebase security rules live in firestore.rules and storage.rules (configured via firebase.json).",
+  "firestoreRulesFile": "firestore.rules",
+  "firestoreIndexesFile": "firestore.indexes.json",
+  "storageRulesFile": "storage.rules",
+  "collections": [
+    "users",
+    "donations",
+    "requests",
+    "request_status",
+    "approvals",
+    "chats",
+    "messages",
+    "notifications",
+    "saved_resources",
+    "wishlists",
+    "live_locations",
+    "reports",
+    "analytics"
+  ]
+}
